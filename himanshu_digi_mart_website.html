@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Himanshu Digi-Mart</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background: linear-gradient(45deg,#ff9a9e,#fad0c4,#fbc2eb,#a6c1ee,#84fab0,#fccb90);
+  background-size:400% 400%;
+  animation:bgMove 10s infinite alternate;
+  color:#222;
+}
+
+@keyframes bgMove{0%{background-position:left}100%{background-position:right}}
+
+header{
+  text-align:center;
+  padding:25px;
+  color:white;
+  background:linear-gradient(90deg,#ff512f,#dd2476);
+  box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* Stylish Titles */
+h1{
+  font-size:2.4rem;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  background: linear-gradient(to right,#fff,#ffeb3b);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+h2{
+  margin-bottom:10px;
+  font-size:1.4rem;
+  text-transform:uppercase;
+  letter-spacing:1px;
+  border-left:5px solid white;
+  padding-left:10px;
+}
+
+section{padding:30px;}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.card{
+  padding:20px;
+  border-radius:20px;
+  color:white;
+  transition:0.3s;
+}
+
+.card:hover{transform:scale(1.05) rotate(1deg);} 
+
+.card:nth-child(1){background:linear-gradient(135deg,#667eea,#764ba2);} 
+.card:nth-child(2){background:linear-gradient(135deg,#ff758c,#ff7eb3);} 
+.card:nth-child(3){background:linear-gradient(135deg,#43cea2,#185a9d);} 
+.card:nth-child(4){background:linear-gradient(135deg,#f7971e,#ffd200);} 
+
+ul{padding-left:20px;}
+ul li{margin:6px 0;}
+
+.contact{
+  background:linear-gradient(135deg,#00c6ff,#0072ff);
+  color:white;
+  border-radius:20px;
+  padding:20px;
+}
+
+.footer{
+  text-align:center;
+  padding:15px;
+  background:black;
+  color:white;
+  margin-top:20px;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:15px;
+  padding:10px 20px;
+  border-radius:30px;
+  background:white;
+  color:black;
+  font-weight:bold;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.btn:hover{background:black;color:white;}
+
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🙏 Himanshu Digi-Mart</h1>
+  <p>All Digital • Printing • Stationery • Lifestyle Services</p>
+</header>
+
+<section>
+  <div class="grid">
+
+    <div class="card">
+      <h2>🖥️ Digital Services</h2>
+      <ul>
+        <li>Online Works (Govt & Private)</li>
+        <li>IPPB Banking 🏦</li>
+        <li>E-Shram, Ayushman Cards</li>
+        <li>Certificates (Income, Caste)</li>
+        <li>Aadhaar Banking (AEPS)</li>
+        <li>PAN & Voter ID</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>📸 Printing</h2>
+      <ul>
+        <li>Passport Photos 📸</li>
+        <li>Photocopy (Colour/B&W)</li>
+        <li>Lamination</li>
+        <li>Invitation Cards</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>📚 Stationery (School & College)</h2>
+      <ul>
+        <li>All Basic Stationery (Pens, Pencils, Notebooks, Geometry Box)</li>
+        <li>Project & Assignment Materials (Chart Papers, Files, Markers)</li>
+        <li>Office & Drawing Supplies (Calculators, Scales, Drawing Sheets) ✏️📏</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>🎁 Lifestyle</h2>
+      <ul>
+        <li>Body Sprays ✨</li>
+        <li>Room Fresheners</li>
+        <li>Cold Drinks 🥤</li>
+        <li>Snacks 🍫</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <div class="contact">
+    <h2>📍 Contact Us</h2>
+    <p>Main Road, Kasipali, Bargarh, Odisha</p>
+    <p>📞 +91 6370720733</p>
+    <p>📧 himanshupadhan202@gmail.com</p>
+    <a href="#" class="btn">Call Now</a>
+  </div>
+</section>
+
+<div class="footer">
+  <p>⏰ 8:00 AM - 9:00 PM | © 2026 Himanshu Digi-Mart</p>
+</div>
+
+</body>
+</html>
